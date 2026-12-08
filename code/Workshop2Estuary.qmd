@@ -1,7 +1,7 @@
 ---
 title: "R for Marine Science Workshop 2 Final Exercise"
 author: "Bryce Mazloum"
-output: html
+format: html
 editor: visual
 ---
 
@@ -24,7 +24,7 @@ rm(list = ls())
 
 # Packages
 
-```{r packages echo = FALSE}
+```{r packages, echo = FALSE}
 library(tidyverse) # Inc dplyr, ggplot2, lubridate etc
 library(readxl) # For reading in excel files
 ```
